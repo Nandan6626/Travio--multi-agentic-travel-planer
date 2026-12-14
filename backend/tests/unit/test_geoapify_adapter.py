@@ -131,3 +131,4 @@ async def test_geoapify_error_handling_401_429_500(adapter):
     async with httpx.AsyncClient(transport=httpx.MockTransport(lambda r: httpx.Response(500, text="Internal Error"))) as client:
         with pytest.raises(GeoapifyServiceUnavailableError):
             await adapter.search_destination("Tokyo", client=client)
+

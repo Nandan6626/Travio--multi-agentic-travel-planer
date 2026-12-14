@@ -80,3 +80,4 @@ export const travelDataService = {
     return await apiFetch(`/offers/${offerId}`, { requiresAuth: true });
   },
 };
+

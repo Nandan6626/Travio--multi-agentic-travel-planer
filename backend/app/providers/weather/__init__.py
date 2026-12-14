@@ -13,3 +13,4 @@ __all__ = [
     "WeatherServiceUnavailableError",
     "interpret_wmo_code",
 ]
+

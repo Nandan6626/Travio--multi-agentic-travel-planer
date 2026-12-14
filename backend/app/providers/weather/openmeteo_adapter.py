@@ -180,3 +180,4 @@ class OpenMeteoAdapter:
             raise WeatherServiceUnavailableError(f"Open-Meteo service unavailable ({status_code}): {reason}")
         else:
             raise WeatherError(f"Weather request failed with HTTP {status_code}: {reason}")
+

@@ -22,3 +22,4 @@ async def get_forecast(
     user_id: uuid.UUID = Depends(get_current_user_id),
 ) -> WeatherForecastResponse:
     return await weather_service.get_forecast(latitude=lat, longitude=lon, days=days)
+

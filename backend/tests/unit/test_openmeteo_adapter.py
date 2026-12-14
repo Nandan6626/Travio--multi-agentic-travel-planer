@@ -87,3 +87,4 @@ async def test_openmeteo_service_unavailable(adapter):
     async with httpx.AsyncClient(transport=transport) as client:
         with pytest.raises(WeatherServiceUnavailableError):
             await adapter.get_forecast(latitude=48.85, longitude=2.35, client=client)
+

@@ -174,3 +174,4 @@ class OSRMAdapter(RoutingAdapterInterface):
             raise RoutingServiceUnavailableError(f"OSRM routing service unavailable ({status_code}): {message}")
         else:
             raise RoutingError(f"Routing request failed with HTTP {status_code}: {message}")
+

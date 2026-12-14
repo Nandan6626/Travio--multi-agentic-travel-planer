@@ -39,3 +39,4 @@ class RouteCalculateResponse(BaseModel):
     legs: List[RouteLeg] = Field(default_factory=list, description="Detailed per-segment distance and duration breakdown")
     profile: str = Field(default="driving", description="Profile used for routing calculation")
     provider: str = Field(default="OSRM", description="Routing data provider name")
+

@@ -29,3 +29,4 @@ class WeatherForecastResponse(BaseModel):
     current: Optional[CurrentWeather] = Field(None, description="Current weather conditions")
     daily: List[DailyWeather] = Field(default_factory=list, description="Day-by-day forecast list")
     provider: str = Field(default="Open-Meteo", description="Authoritative weather provider name")
+

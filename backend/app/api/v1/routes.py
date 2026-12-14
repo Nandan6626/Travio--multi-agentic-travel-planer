@@ -23,3 +23,4 @@ async def calculate_route(
     user_id: uuid.UUID = Depends(get_current_user_id),
 ) -> RouteCalculateResponse:
     return await routing_service.calculate_route(request)
+

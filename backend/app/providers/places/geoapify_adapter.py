@@ -45,7 +45,7 @@ class GeoapifyAdapter:
         base_url: str = "https://api.geoapify.com",
         timeout_seconds: float = 8.0,
     ):
-        self.api_key = api_key or settings.GEOAPIFY_API_KEY
+        self.api_key = api_key if api_key is not None else settings.GEOAPIFY_API_KEY
         self.base_url = base_url.rstrip("/")
         self.timeout_seconds = timeout_seconds
 
@@ -289,3 +289,4 @@ class GeoapifyAdapter:
             website=website,
             is_cached=False,
         )
+

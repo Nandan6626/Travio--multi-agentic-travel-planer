@@ -40,3 +40,4 @@ class WeatherService:
                 status_code=status.HTTP_502_BAD_GATEWAY,
                 detail=f"Weather retrieval failed: {e}",
             )
+

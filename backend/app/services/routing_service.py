@@ -48,3 +48,4 @@ class RoutingService:
                 status_code=status.HTTP_502_BAD_GATEWAY,
                 detail=f"Routing calculation failed: {e}",
             )
+
